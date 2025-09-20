@@ -1,0 +1,10 @@
+.todo {
+    color: white;
+    background-color: black;
+}
+
+body{
+    justify-items: center;
+    min-height: 100vh;
+    align-content: space-around ;
+}
